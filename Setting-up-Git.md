@@ -1,4 +1,3 @@
-# Setting up Git
 ## Downloading
 Go to <https://git-scm.com/downloads> and download git for your operating system.
 ## Getting started (on windows)
