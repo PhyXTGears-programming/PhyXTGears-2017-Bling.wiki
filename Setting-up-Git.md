@@ -7,6 +7,6 @@ Go to the Git Bash (on windows) or Terminal (on a mac), and enter your name:
 ```git config --global user.name "YOUR NAME"```  
 Then, enter your email:  
 ```git config --global user.email "YOUR EMAIL"```  
-* Replace YOUR NAME and YOU EMAIL with you name and email respectively, but leave the quotes around them.
+* Replace YOUR NAME and YOUR EMAIL with you name and email respectively, but leave the quotes around them.
 ## Next
 Next read about how to clone this repository.
