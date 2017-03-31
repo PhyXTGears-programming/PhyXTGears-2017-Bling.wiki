@@ -1,6 +1,6 @@
 ## Downloading
-Go to <https://git-scm.com/downloads> and download git for your operating system.
-## Getting started (on windows)
-For this you should use the Git GUI that comes with git.
+Go to <git-scm.com/downloads> and download git for your operating system.
+## Github
+Go to <desktop.github.com> to download GitHub desktop, which is what we will use.
 ## Next
 Next read about how to clone this repository.
