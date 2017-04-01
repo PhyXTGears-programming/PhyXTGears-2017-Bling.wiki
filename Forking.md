@@ -8,7 +8,7 @@ git checkout master
 git reset --hard upstream/master  
 git push origin master --force 
 ```
-* Hint: to enter the path on a mac, go into the folder in finder, press &#8984;Up arrow, then drag the folder with your repository onto your terminal window, this will insert the path at the current cursor position
+* Hint: to enter the path on a mac, go into the folder in finder, press &#8984;&#8593;, then drag the folder with your repository onto your terminal window, this will insert the path at the current cursor position
 
 ## Fork
 Go to the main code page of our repository.
