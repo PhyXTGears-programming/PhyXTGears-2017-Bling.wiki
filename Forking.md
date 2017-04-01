@@ -1,4 +1,4 @@
-## If you already forked
+# If you already forked
 If you already have a fork and want to reset it to our repository, just go into Git Bash or Terminal and enter this:
 ```shell
 cd PATH-TO-YOUR-REPOSTITORY-ON-YOUR-COMPUTER
@@ -10,7 +10,7 @@ git push origin master --force
 ```
 * Hint: to enter the path on a mac, go into the folder in finder, press &#8984;&#8593;, then drag the folder with your repository onto your terminal window, this will insert the path at the current cursor position
 
-## Fork
+# Fork
 Go to the main code page of our repository.
 Click Fork (near the upper right corner).
 ## Open in GitHub Desktop
