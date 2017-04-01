@@ -1,6 +1,5 @@
 ## If you already forked
 If you already have a fork and want to reset it to our repository, just go into Git Bash or Terminal and enter this:
-* Hint: to enter the path on a mac, go into the folder in finder, press Command and Up arrow, then drag the folder with your repository onto your terminal window, this will insert the path at the current cursor position
 ```shell
 cd PATH-TO-YOUR-REPOSTITORY-ON-YOUR-COMPUTER
 git remote add upstream https://github.com/PhyXTGears-1720-pro/PhyXTGears-2017-Bling.git
@@ -9,6 +8,7 @@ git checkout master
 git reset --hard upstream/master  
 git push origin master --force 
 ```
+* Hint: to enter the path on a mac, go into the folder in finder, press Command and Up arrow, then drag the folder with your repository onto your terminal window, this will insert the path at the current cursor position
 
 ## Fork
 Go to the main code page of our repository.
