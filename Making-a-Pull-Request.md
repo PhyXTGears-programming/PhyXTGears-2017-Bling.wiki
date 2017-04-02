@@ -1,4 +1,4 @@
-## Making the Request
+# Making the Request
 In GitHub Desktop go to your fork and click Pull Request in the upper right corner.
 Then, enter a title and a description.
 #### Check that you are creating a pull request with the right locations
